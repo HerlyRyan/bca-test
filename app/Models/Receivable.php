@@ -2,9 +2,17 @@
 
 namespace App\Models;
 
+use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class Receivable extends Model
 {
-    //
+    use HasFactory;
+
+    protected $fillable = [
+        'asuransi',
+        'down_payment',
+        'lama_kredit',
+        'angsuran',
+    ];
 }
